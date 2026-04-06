@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EGO EVENTUM — Corporate Event Architecture</title>
+    <meta name="description" content="Ego Eventum — Premium corporate event planning. Quality over quantity. We architect experiences that transcend expectations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <a href="#" class="nav__logo">EGO<span>EVENTUM</span></a>
+        <div class="nav__links">
+            <a href="#philosophy">Philosophy</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#process">Process</a>
+            <a href="#" class="nav__cta" id="navCta">Inquire</a>
+        </div>
+        <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+            <span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#process">Process</a>
+        <a href="#" class="mobile-menu__cta" id="mobileCta">Inquire</a>
+    </div>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+        <div class="hero__video-wrap">
+            <video class="hero__video" autoplay muted loop playsinline>
+                <source src="" type="video/mp4">
+            </video>
+            <div class="hero__video-fallback"></div>
+        </div>
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+            <div class="hero__kinetic">
+                <div class="hero__line hero__line--1">
+                    <span class="kinetic-word" data-delay="0">We</span>
+                    <span class="kinetic-word" data-delay="100">Don't</span>
+                    <span class="kinetic-word" data-delay="200">Plan</span>
+                    <span class="kinetic-word" data-delay="300">Events.</span>
+                </div>
+                <div class="hero__line hero__line--2">
+                    <span class="kinetic-word" data-delay="600">We</span>
+                    <span class="kinetic-word accent" data-delay="700">Architect</span>
+                    <span class="kinetic-word" data-delay="800">Experiences.</span>
+                </div>
+            </div>
+            <p class="hero__sub">Corporate Event Production &bull; Conferences &bull; Brand Activations</p>
+            <div class="hero__scroll">
+                <div class="hero__scroll-line"></div>
+                <span>Scroll</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PHILOSOPHY ===================== -->
+    <section class="philosophy" id="philosophy">
+        <div class="philosophy__container">
+            <span class="philosophy__label">Our Philosophy</span>
+            <h2 class="philosophy__heading">
+                Quality<br>
+                <em>over</em><br>
+                Quantity<span class="philosophy__dot">.</span>
+            </h2>
+            <div class="philosophy__divider"></div>
+            <p class="philosophy__text">
+                Every event we touch is treated as a singular masterpiece. We don't chase volume — we pursue perfection.
+                One client, one vision, one flawless execution. This is not event planning. This is event architecture.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section class="portfolio" id="portfolio">
+        <div class="portfolio__header">
+            <span class="portfolio__label">Selected Work</span>
+            <h2 class="portfolio__heading">Events That<br>Speak Volumes</h2>
+        </div>
+        <div class="portfolio__masonry" id="masonry">
+            <div class="portfolio__item portfolio__item--tall" data-category="conference">
+                <div class="portfolio__img" style="background-image: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+                    <div class="portfolio__img-inner">
+                        <svg viewBox="0 0 100 100" class="portfolio__placeholder-icon"><circle cx="50" cy="50" r="30" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/><path d="M35 50 L50 35 L65 50 L50 65Z" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/></svg>
+                    </div>
+                </div>
+                <div class="portfolio__info">
+                    <h3>Annual Tech Summit 2025</h3>
+                    <span>Conference &bull; 2,400 Attendees</span>
+                </div>
+            </div>
+            <div class="portfolio__item" data-category="gala">
+                <div class="portfolio__img" style="background-image: linear-gradient(135deg, #0f3460 0%, #533483 100%);">
+                    <div class="portfolio__img-inner">
+                        <svg viewBox="0 0 100 100" class="portfolio__placeholder-icon"><circle cx="50" cy="50" r="25" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/><rect x="30" y="30" width="40" height="40" rx="5" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/></svg>
+                    </div>
+                </div>
+                <div class="portfolio__info">
+                    <h3>Charity Gala Night</h3>
+                    <span>Gala &bull; 800 Guests</span>
+                </div>
+            </div>
+            <div class="portfolio__item" data-category="launch">
+                <div class="portfolio__img" style="background-image: linear-gradient(135deg, #1a1a2e 0%, #e94560 100%);">
+                    <div class="portfolio__img-inner">
+                        <svg viewBox="0 0 100 100" class="portfolio__placeholder-icon"><polygon points="50,20 80,80 20,80" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/></svg>
+                    </div>
+                </div>
+                <div class="portfolio__info">
+                    <h3>Product Launch — Nexus</h3>
+                    <span>Brand Activation &bull; Immersive</span>
+                </div>
+            </div>
+            <div class="portfolio__item portfolio__item--tall" data-category="corporate">
+                <div class="portfolio__img" style="background-image: linear-gradient(135deg, #2d3436 0%, #636e72 100%);">
+                    <div class="portfolio__img-inner">
+                        <svg viewBox="0 0 100 100" class="portfolio__placeholder-icon"><circle cx="50" cy="50" r="35" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/><circle cx="50" cy="50" r="20" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/><circle cx="50" cy="50" r="5" fill="rgba(255,255,255,0.2)"/></svg>
+                    </div>
+                </div>
+                <div class="portfolio__info">
+                    <h3>CEO Awards Ceremony</h3>
+                    <span>Corporate &bull; 1,200 Attendees</span>
+                </div>
+            </div>
+            <div class="portfolio__item" data-category="conference">
+                <div class="portfolio__img" style="background-image: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 100%);">
+                    <div class="portfolio__img-inner">
+                        <svg viewBox="0 0 100 100" class="portfolio__placeholder-icon"><rect x="25" y="25" width="50" height="50" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1" transform="rotate(45 50 50)"/></svg>
+                    </div>
+                </div>
+                <div class="portfolio__info">
+                    <h3>Innovation Forum</h3>
+                    <span>Conference &bull; 3-Day Event</span>
+                </div>
+            </div>
+            <div class="portfolio__item" data-category="private">
+                <div class="portfolio__img" style="background-image: linear-gradient(135deg, #2d3436 0%, #d63031 100%);">
+                    <div class="portfolio__img-inner">
+                        <svg viewBox="0 0 100 100" class="portfolio__placeholder-icon"><path d="M25,50 Q50,20 75,50 Q50,80 25,50Z" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/></svg>
+                    </div>
+                </div>
+                <div class="portfolio__info">
+                    <h3>Private Soirée</h3>
+                    <span>Exclusive &bull; 150 Guests</span>
+                </div>
+            </div>
+            <div class="portfolio__item portfolio__item--wide" data-category="festival">
+                <div class="portfolio__img" style="background-image: linear-gradient(135deg, #0f3460 0%, #1a1a2e 100%);">
+                    <div class="portfolio__img-inner">
+                        <svg viewBox="0 0 200 100" class="portfolio__placeholder-icon"><circle cx="60" cy="50" r="25" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/><circle cx="140" cy="50" r="25" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/><line x1="85" y1="50" x2="115" y2="50" stroke="rgba(255,255,255,0.15)" stroke-width="1"/></svg>
+                    </div>
+                </div>
+                <div class="portfolio__info">
+                    <h3>Summer Brand Festival</h3>
+                    <span>Festival &bull; 5,000+ Attendees</span>
+                </div>
+            </div>
+            <div class="portfolio__item" data-category="corporate">
+                <div class="portfolio__img" style="background-image: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);">
+                    <div class="portfolio__img-inner">
+                        <svg viewBox="0 0 100 100" class="portfolio__placeholder-icon"><rect x="20" y="35" width="60" height="30" rx="3" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/></svg>
+                    </div>
+                </div>
+                <div class="portfolio__info">
+                    <h3>Corporate Retreat</h3>
+                    <span>Team Building &bull; 3 Days</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROCESS ===================== -->
+    <section class="process" id="process">
+        <div class="process__container">
+            <div class="process__header">
+                <span class="process__label">How We Work</span>
+                <h2 class="process__heading">Precision-Engineered<br>Event Delivery</h2>
+            </div>
+            <div class="process__grid">
+                <div class="process__step" data-step="01">
+                    <div class="process__icon-wrap">
+                        <canvas class="process__icon-canvas" data-icon="discovery"></canvas>
+                        <div class="process__icon-glow"></div>
+                    </div>
+                    <div class="process__step-content">
+                        <span class="process__step-num">01</span>
+                        <h3>Discovery</h3>
+                        <p>Deep-dive consultation to understand your vision, audience, objectives, and brand DNA.</p>
+                    </div>
+                </div>
+                <div class="process__step" data-step="02">
+                    <div class="process__icon-wrap">
+                        <canvas class="process__icon-canvas" data-icon="blueprint"></canvas>
+                        <div class="process__icon-glow"></div>
+                    </div>
+                    <div class="process__step-content">
+                        <span class="process__step-num">02</span>
+                        <h3>Blueprint</h3>
+                        <p>Technical planning, venue engineering, AV mapping, and logistics architecture.</p>
+                    </div>
+                </div>
+                <div class="process__step" data-step="03">
+                    <div class="process__icon-wrap">
+                        <canvas class="process__icon-canvas" data-icon="production"></canvas>
+                        <div class="process__icon-glow"></div>
+                    </div>
+                    <div class="process__step-content">
+                        <span class="process__step-num">03</span>
+                        <h3>Production</h3>
+                        <p>Full-stack execution — staging, lighting, sound, catering, and real-time coordination.</p>
+                    </div>
+                </div>
+                <div class="process__step" data-step="04">
+                    <div class="process__icon-wrap">
+                        <canvas class="process__icon-canvas" data-icon="delivery"></canvas>
+                        <div class="process__icon-glow"></div>
+                    </div>
+                    <div class="process__step-content">
+                        <span class="process__step-num">04</span>
+                        <h3>Delivery</h3>
+                        <p>Flawless day-of management with post-event analytics and performance reporting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA / INQUIRY OVERLAY ===================== -->
+    <section class="cta-trigger" id="ctaTrigger">
+        <div class="cta-trigger__content">
+            <h2 class="cta-trigger__heading">Ready to Create<br>Something <em>Extraordinary</em>?</h2>
+            <button class="cta-trigger__btn" id="openInquiry">
+                <span>Begin Your Inquiry</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- Full-Screen Inquiry Overlay -->
+    <div class="inquiry" id="inquiry">
+        <button class="inquiry__close" id="closeInquiry" aria-label="Close inquiry form">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 8l16 16M24 8L8 24"/></svg>
+        </button>
+        <div class="inquiry__inner">
+            <div class="inquiry__left">
+                <span class="inquiry__label">Private Inquiry</span>
+                <h2 class="inquiry__heading">Let's Architect<br>Your Next Event.</h2>
+                <p class="inquiry__sub">Share the essentials below, and we'll respond within 24 hours with a personalized consultation plan.</p>
+                <div class="inquiry__contact-info">
+                    <div class="inquiry__contact-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <span>hello@egoeventum.com</span>
+                    </div>
+                    <div class="inquiry__contact-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                        <span>+995 XXX XXX XXX</span>
+                    </div>
+                    <div class="inquiry__contact-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+                        <span>@egoeventum</span>
+                    </div>
+                </div>
+            </div>
+            <div class="inquiry__right">
+                <form class="inquiry__form" id="inquiryForm">
+                    <div class="inquiry__field">
+                        <input type="text" id="name" name="name" required placeholder=" ">
+                        <label for="name">Full Name</label>
+                    </div>
+                    <div class="inquiry__field">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">Email Address</label>
+                    </div>
+                    <div class="inquiry__field">
+                        <input type="text" id="company" name="company" placeholder=" ">
+                        <label for="company">Company / Organization</label>
+                    </div>
+                    <div class="inquiry__field">
+                        <select id="eventType" name="eventType" required>
+                            <option value="" disabled selected></option>
+                            <option value="conference">Conference</option>
+                            <option value="gala">Gala / Awards</option>
+                            <option value="launch">Product Launch</option>
+                            <option value="corporate">Corporate Event</option>
+                            <option value="festival">Festival / Activation</option>
+                            <option value="private">Private Event</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <label for="eventType">Event Type</label>
+                    </div>
+                    <div class="inquiry__row">
+                        <div class="inquiry__field">
+                            <input type="text" id="date" name="date" placeholder=" ">
+                            <label for="date">Preferred Date</label>
+                        </div>
+                        <div class="inquiry__field">
+                            <input type="number" id="guests" name="guests" placeholder=" " min="1">
+                            <label for="guests">Est. Guests</label>
+                        </div>
+                    </div>
+                    <div class="inquiry__field">
+                        <textarea id="message" name="message" rows="3" placeholder=" "></textarea>
+                        <label for="message">Tell Us About Your Vision</label>
+                    </div>
+                    <button type="submit" class="inquiry__submit">
+                        <span>Send Inquiry</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="#" class="footer__logo">EGO<span>EVENTUM</span></a>
+                <p>Architecting unforgettable corporate experiences.</p>
+            </div>
+            <div class="footer__socials">
+                <a href="https://www.instagram.com/egoeventum" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+                </a>
+                <a href="#" aria-label="Facebook">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+            </div>
+            <div class="footer__copy">
+                <p>&copy; 2026 Ego Eventum. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
